@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+# local user data created when the app runs
+storage/user_data.json
+storage/tripwise_export.json
